@@ -1,0 +1,5 @@
+dist/
+aether
+aether-cli
+*.exe
+.DS_Store
